@@ -1,0 +1,40 @@
+<audio autoplay loop>
+  <source src="scaryyyooo.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>The Forgotten Room</title>
+    <style>
+      body {
+        background-color: black;
+        color: red;
+        font-family: "Courier New", monospace;
+        text-align: center;
+        padding: 50px;
+      }
+      h1 {
+        font-size: 50px;
+        text-shadow: 0 0 10px red;
+      }
+      p {
+        font-size: 20px;
+        line-height: 1.6;
+      }
+      .glitch {
+        animation: flicker 1.5s infinite;
+      }
+      @keyframes flicker {
+        0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+        20%, 24%, 55% { opacity: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="glitch">Do Not Enter</h1>
+    <p>You shouldn’t be here. The walls are watching.</p>
+    <p>Every click brings you closer to something you cannot escape...</p>
+    <p style="font-size:14px; margin-top:50px;">© 2025 The Forgotten Ones</p>
+  </body>
+</html>
